@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <title>SweetBoxes.com/pedidos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav>
+        <div class="logo">
+            <img src="/imagenes/LogoSweetBoxes.png" alt="Logo SweetBoxes">
+        </div>
+        <ul class="menu">
+            <li><a href="Index.html">Inicio</a></li>
+            <li><a href="Index.html/#servicios">Servicios</a></li>
+            <li><a href="Index.html/#contacto">Contacto</a></li>
+            <li><a href="Index.html/#decision">Acerca de nosotros</a></li>
+            <li><a href="pedidos.html">Haz tu Pedido</a></li>
+            <li><a href="quejasySugerencias.html">Comentarios</a></li>
+            <!--<li><a href="#">Galería</a></li> agregar galeria -->
+        </ul>
+    </nav>
+  </header>
+
+    <main>
+    
+    
+    <div class="container">
+      <section class="order-form">
+          <form action="enviar-pedido" clas="order-form">
+      <h2 id="pedidos">Haz tu pedido</h2>
+      <p>Selecciona tu caja</p>
+      <label for="cajaSencilla"><input type="radio" id="cajaSencilla" name="seleccionCaja" value="Caja Sencilla">caja sencilla</label>
+      <label for="cajaEspecial"><input type="radio" id="cajaEspecial"name="seleccionCaja" value="Caja Especial"checked>caja especial</label>
+    
+      <h2>Selecciona el papel de tu caja</h2>
+      <label for="rojo">
+        <input type="radio" id="rojo" name="colorPapel" value="Papel Rojo" checked>rojo
+      </label>
+      <label for="rosa">
+        <input type="radio" id="rosa" name="colorPapel" value="Papel Rosa">rosa
+      </label>
+      <label for="negro">
+        <input type="radio" id="negro" name="colorPapel"value="Papel Negro">negro
+      </label>
+      
+      <h2>Agrega a tu caja</h2>
+      <label for="rosa">
+        <input type="checkbox"id="rosa" value="Extra: Rosa">rosa decorativa
+      </label>
+      <label for="bouquete">
+        <input type="checkbox"id="bouquete"value="Extra: Bouquete">bouquete
+      </label>
+      <label for="liston">
+        <input type="checkbox"id="liston" value="Extra: Liston">listón de regalo
+      </label>
+
+      <h2><strong>domicilio:</strong></h2>
+      <input type="text" id="domicilio" required placeholder="direccion de envio">
+
+      <h2>Email</h2>
+      <input type="text" id="Email" placeholder="direccion de contacto" required>
+      
+      <button type="submit">registrar</button>
+    </form>
+    </div>
+      </section>
+  
+    <br>
+</main>
+</body>
+<footer>
+  <div class="footer-content">
+      <div class="footer-logo">
+          <img src="imagenes/LogoSweetBoxes.png" alt="Logo Sweet Boxes">
+      </div>
+  </div>
+  <div class="footer-info">
+    2023 Sweet Boxes. Todos los derechos reservados.
+  </div>
+</footer>
+</html>

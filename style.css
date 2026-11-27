@@ -1,0 +1,252 @@
+/* Estilos header */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* Estilos de la barra de navegación */
+header {
+    background-color: #B0E0E6; /* Color pastel (azul aqua) de fondo de la barra de navegación */
+    padding: 10px 0;
+}
+
+nav {
+    max-width: 1200px; /* Ancho máximo del contenido */
+    margin: 0 auto; /* Centrar el contenido en la página */
+    display: flex;
+    justify-content: space-between; /* Espacio entre el logo y el menú */
+    align-items: center;
+}
+
+.logo img {
+    max-height: 50px; /* Altura máxima del logo */
+}
+
+.menu {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.menu li {
+    display: inline;
+    margin-right: 20px; /* Espacio entre elementos del menú */
+}
+
+.menu li:last-child {
+    margin-right: 0; /* Eliminar el espacio derecho en el último elemento */
+}
+
+.menu a {
+    text-decoration: none;
+    color: #D2691E; /* Color pastel (chocolate) de texto de los enlaces */
+    font-weight: bold;
+    transition: color 0.3s; /* Transición de color al pasar el mouse */
+}
+
+.menu a:hover {
+    color: #20B2AA; /* Color pastel (turquesa) al pasar el mouse */
+}
+.menu li:last-child {
+    margin-right: 0; /* Eliminar el espacio derecho en el último elemento */
+}
+/* ------------------------------------------------------------------------------ */
+/* Estilos del formulario de comentarios */
+.section-comentario {
+    background-color: #B0E0E6; /* Color pastel (azul aqua) de fondo de la sección */
+    padding: 20px;
+    margin-bottom: 20px; /* Margen inferior para separar secciones */
+    border-radius: 10px;
+}
+
+.section-comentario h2 {
+    color: #D2691E; /* Color pastel (chocolate) para el encabezado */
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.form-comentario{
+    display: flex;
+    flex-direction: column;
+}
+
+textarea {
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #D2691E; /* Borde en color pastel (chocolate) */
+    border-radius: 5px;
+    resize: none; /* Evitar que el usuario redimensione el área de texto */
+}
+
+button {
+    background-color: #20B2AA; /* Color pastel (turquesa) para el botón */
+    color: #fff; /* Texto en color blanco */
+    border: none;
+    border-radius: 5px;
+    padding: 10px 20px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #D2691E; /* Cambiar el color del botón al pasar el mouse */
+}
+
+.footer-comentario{
+    color: #8B4513; /* Color pastel (marrón) para el pie de página */
+    font-size: 14px;
+    text-align: center;
+}
+/* ---------------------------------------------------------------------- */
+/* Estilos del pie de página */
+footer {
+    background-color: #B0E0E6; /* Color pastel (azul aqua) de fondo del pie de página */
+    padding: 20px 0;
+    text-align: center;
+}
+
+.footer-content {
+    max-width: 1200px; /* Ancho máximo del contenido del pie de página */
+    margin: 0 auto; /* Centrar el contenido en la página */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-logo img {
+    max-height: 30px; /* Altura máxima del logo en el pie de página */
+}
+.footer-info {
+    color: #8B4513; /* Color pastel (marrón) para el texto del pie de página */
+    font-size: 14px;
+}
+/* ---------------------------------------------------------------------------------------------- */
+/* Estilo para el formulario de pedido */
+
+/* Encabezado del formulario */
+.order-form h2 {
+    color: #D2691E; /* Color pastel (chocolate) para el encabezado */
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+/* Párrafos dentro del formulario */
+.order-form p {
+    color: #8B4513; /* Color pastel (marrón) para los párrafos */
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+/* Inputs de tipo text y email */
+.order-form input[type="text"],
+.order-form input[type="email"] {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #D2691E; /* Borde en color pastel (chocolate) */
+    border-radius: 5px;
+}
+
+/* Inputs de tipo radio y checkbox */
+.order-form input[type="radio"],
+.order-form input[type="checkbox"] {
+    margin-right: 5px; /* Espacio entre elementos radio/checkbox */
+    margin-bottom: 10px; /* Espacio inferior */
+}
+
+/* Etiquetas para inputs radio/checkbox */
+.order-form label {
+    color: #8B4513; /* Color pastel (marrón) para las etiquetas */
+    font-weight: bold;
+}
+
+/* Botón de envío */
+.order-form button[type="submit"] {
+    background-color: #20B2AA; /* Color pastel (turquesa) para el botón de envío */
+    color: #fff; /* Texto en color blanco */
+    border: none;
+    border-radius: 5px;
+    padding: 10px 20px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.order-form button[type="submit"]:hover {
+    background-color: #D2691E; /* Cambiar el color del botón al pasar el mouse */
+}
+/* ----------------------------------------- */
+/* Estilos para el contenedor */
+.container {
+    max-width: 800px; /* Ancho máximo del contenedor */
+    margin: 0 auto; /* Centrar el contenedor en la página */
+    padding: 20px; /* Espaciado interior para separar los formularios */
+}
+
+/* Estilos para los formularios (se pueden personalizar según tus necesidades) */
+.order-form {
+    margin-bottom: 20px; /* Espaciado inferior entre formularios */
+    padding: 20px; /* Espaciado interior de los formularios */
+    border: 1px solid #ccc; /* Borde alrededor de los formularios */
+    border-radius: 5px; /* Bordes redondeados */
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.2); /* Sombra suave alrededor de los formularios */
+}
+/* ------------------------------------------------------------------------ */
+/* Estilos para el contenedor de la página inicial */
+.container-index {
+    max-width: 800px; /* Ancho máximo del contenedor */
+    margin: 0 auto; /* Centrar el contenedor en la página */
+    padding: 20px; /* Espaciado interior */
+    background-color: #B0E0E6; /* Cambiado a color pastel (azul aqua) */
+    border-radius: 10px; /* Bordes redondeados */
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2); /* Sombra suave alrededor del contenedor */
+}
+
+/* Estilos para títulos (h2) */
+.container-index h2 {
+    color: #D2691E; /* Color pastel (chocolate) para los títulos */
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+/* Estilos para párrafos (p) */
+.container-index p {
+    color: #8B4513; /* Color pastel (marrón) para los párrafos */
+    margin-bottom: 15px;
+}
+
+/* Estilos para imágenes */
+.container-index img {
+    max-width: 100%; /* Ajustar imágenes al ancho del contenedor */
+    height: auto; /* Mantener la proporción de aspecto */
+    margin-bottom: 15px; /* Espaciado inferior entre imágenes */
+    border-radius: 5px; /* Bordes redondeados para las imágenes */
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.2); /* Sombra suave alrededor de las imágenes */
+    
+}
+
+/* Estilos para saltos de línea */
+.container-index br {
+    display: block; /* Agregar espacio vertical */
+    margin-bottom: 15px;
+}
+
+/* Estilos para listas desordenadas (ul) */
+.container-index ul {
+    color: #8B4513; /* Color pastel (marrón) para la lista */
+    margin-bottom: 15px;
+}
+
+/* Estilos para enlaces (a) */
+.container-index a {
+    color: #20B2AA; /* Color pastel (turquesa) para los enlaces */
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.container-index a:hover {
+    color: #D2691E; /* Cambiar el color al pasar el mouse */
+}
+
+
